@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Учебная панель управления записями и выручкой салона красоты." />
+    <title>Glow Desk — панель управления</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Главное меню">
+        <a class="brand" href="#main" aria-label="Glow Desk — главная">
+          <span class="brand-mark">g<span>.</span></span>
+          <span>glow<span class="brand-light">desk</span></span>
+        </a>
+        <p class="nav-caption">РАБОЧЕЕ ПРОСТРАНСТВО</p>
+        <nav class="nav-list">
+          <a class="nav-item active" href="#overview"><span class="nav-icon">▦</span>Обзор</a>
+          <a class="nav-item" href="#appointments"><span class="nav-icon">▤</span>Записи <span class="nav-count" id="nav-count">0</span></a>
+          <a class="nav-item" href="#appointments"><span class="nav-icon">♙</span>Клиенты</a>
+          <a class="nav-item" href="#revenue-chart"><span class="nav-icon">◷</span>Аналитика</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="help-card"><span class="help-spark">✦</span><strong>Хороший день начинается с порядка</strong><p>Все записи и цифры — в одном месте.</p><a href="#appointments">К списку записей <span>↗</span></a></div>
+          <div class="profile"><div class="profile-avatar">АК</div><div><strong>Алия К.</strong><small>Владелец салона</small></div><span class="profile-more">···</span></div>
+        </div>
+      </aside>
+
+      <main id="main" class="main-content">
+        <header class="topbar">
+          <div class="breadcrumbs">Glow Studio <span>/</span> <strong>Обзор</strong></div>
+          <div class="top-actions"><span class="today-label"><span class="live-dot"></span>Воскресенье, 29 ноября 2026</span><button class="icon-button" aria-label="Уведомления">♧<i></i></button><div class="profile-avatar top-avatar">АК</div></div>
+        </header>
+        <section class="welcome-row" id="overview">
+          <div><p class="eyebrow">ОБЗОР САЛОНА</p><h1>Доброе утро, Алия <span>✦</span></h1><p class="welcome-subtitle">Вот что происходит в Glow Studio сегодня.</p></div>
+          <button class="primary-button" id="export-button"><span>↓</span> Экспорт в CSV</button>
+        </section>
+
+        <section class="period-bar" aria-label="Фильтр периода">
+          <div class="period-tabs" role="group" aria-label="Период аналитики">
+            <button class="period-button" data-period="week">Неделя</button><button class="period-button active" data-period="month" aria-pressed="true">Месяц</button><button class="period-button" data-period="year">Год</button>
+          </div>
+          <div class="period-date"><span>▦</span><span id="period-label">1 — 29 ноября 2026</span><span class="chevron">⌄</span></div>
+        </section>
+
+        <section class="kpi-grid" aria-label="Ключевые показатели">
+          <article class="kpi-card"><div class="kpi-top"><span>Выручка</span><span class="kpi-icon mint">₸</span></div><strong class="kpi-value" id="kpi-revenue">—</strong><div class="kpi-foot"><span class="trend" id="trend-revenue">—</span><span>к прошлому периоду</span></div><div class="mini-bars" aria-hidden="true"><i style="height:36%"></i><i style="height:48%"></i><i style="height:41%"></i><i style="height:62%"></i><i style="height:54%"></i><i style="height:78%"></i><i style="height:68%"></i><i style="height:94%"></i></div></article>
+          <article class="kpi-card"><div class="kpi-top"><span>Записи</span><span class="kpi-icon lavender">▤</span></div><strong class="kpi-value" id="kpi-orders">—</strong><div class="kpi-foot"><span class="trend" id="trend-orders">—</span><span>к прошлому периоду</span></div><div class="mini-bars lavender-bars" aria-hidden="true"><i style="height:48%"></i><i style="height:37%"></i><i style="height:66%"></i><i style="height:52%"></i><i style="height:76%"></i><i style="height:61%"></i><i style="height:88%"></i><i style="height:98%"></i></div></article>
+          <article class="kpi-card"><div class="kpi-top"><span>Средний чек</span><span class="kpi-icon peach">◉</span></div><strong class="kpi-value" id="kpi-average">—</strong><div class="kpi-foot"><span class="trend" id="trend-average">—</span><span>к прошлому периоду</span></div><div class="mini-bars peach-bars" aria-hidden="true"><i style="height:60%"></i><i style="height:44%"></i><i style="height:51%"></i><i style="height:72%"></i><i style="height:66%"></i><i style="height:82%"></i><i style="height:75%"></i><i style="height:95%"></i></div></article>
+          <article class="kpi-card"><div class="kpi-top"><span>Новые клиенты</span><span class="kpi-icon blue">✳</span></div><strong class="kpi-value" id="kpi-leads">—</strong><div class="kpi-foot"><span class="trend" id="trend-leads">—</span><span>к прошлому периоду</span></div><div class="mini-bars blue-bars" aria-hidden="true"><i style="height:30%"></i><i style="height:55%"></i><i style="height:41%"></i><i style="height:62%"></i><i style="height:58%"></i><i style="height:79%"></i><i style="height:70%"></i><i style="height:96%"></i></div></article>
+        </section>
+
+        <section class="content-grid">
+          <article class="card chart-card" id="revenue-chart">
+            <div class="card-heading"><div><p class="eyebrow">ФИНАНСЫ</p><h2>Динамика выручки</h2></div><button class="select-like" id="chart-period-label">За месяц <span>⌄</span></button></div>
+            <div class="chart-total"><strong id="chart-total">—</strong><span class="chart-total-caption">выручка за период</span></div>
+            <div class="chart-wrap"><div class="y-labels" id="y-labels"></div><svg id="revenue-svg" viewBox="0 0 720 220" role="img" aria-label="График выручки за выбранный период" preserveAspectRatio="none"><defs><linearGradient id="area-fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#7a63df" stop-opacity=".2"/><stop offset="100%" stop-color="#7a63df" stop-opacity="0"/></linearGradient></defs><g id="chart-grid"></g><path id="chart-area" d="" fill="url(#area-fill)"></path><path id="chart-line" d="" fill="none" stroke="#755de0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><g id="chart-dots"></g></svg></div><div class="x-labels" id="x-labels"></div>
+          </article>
+          <article class="card status-card"><div class="card-heading"><div><p class="eyebrow">СЕГОДНЯ</p><h2>Записи по статусу</h2></div><span class="more-button">···</span></div><div class="donut-area"><div class="donut" id="status-donut"><div class="donut-center"><strong id="status-total">0</strong><span>всего</span></div></div><div class="legend" id="status-legend"></div></div><div class="day-note"><span class="live-dot"></span><span>Данные за <strong>сегодня</strong></span></div></article>
+        </section>
+
+        <section class="card table-card" id="appointments">
+          <div class="table-heading"><div><p class="eyebrow">РАБОЧИЙ СПИСОК</p><h2>Последние записи <span class="table-count" id="table-count">0</span></h2></div><div class="table-tools"><label class="search-box"><span>⌕</span><input id="search-input" type="search" placeholder="Поиск клиента" aria-label="Поиск клиента" /></label><label class="filter-box"><span class="filter-icon">☷</span><select id="status-filter" aria-label="Фильтр по статусу"><option value="all">Все статусы</option><option value="Новый">Новый</option><option value="В работе">В работе</option><option value="Оплачен">Оплачен</option><option value="Отменен">Отменен</option></select></label><button class="icon-button table-menu" aria-label="Дополнительные действия">···</button></div></div>
+          <div class="table-scroll"><table><thead><tr><th>КЛИЕНТ</th><th>УСЛУГА</th><th>СУММА</th><th>ДАТА</th><th>СТАТУС</th><th></th></tr></thead><tbody id="orders-body"></tbody></table><div class="empty-state" id="empty-state" hidden>По выбранным фильтрам записей нет.</div></div>
+          <div class="table-footer"><span id="table-summary">Показаны записи</span><div class="pagination"><button aria-label="Предыдущая страница" disabled>‹</button><button class="page-current" aria-label="Страница 1">1</button><button aria-label="Следующая страница" disabled>›</button></div></div>
+        </section>
+        <footer class="disclaimer"><span>✦</span> Учебные данные · суммы и клиенты в панели демонстрационные</footer>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
