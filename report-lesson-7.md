@@ -49,21 +49,21 @@ python -m http.server 5507
 
 | № | Продукт | Что сделано | Папка / отчёт |
 | --- | --- | --- | --- |
-| 1 | **ElektroCalc** — расчёты для электриков | Мобильная веб-визитка, форма заявки с валидацией | [`02-ElektroCalc`](../02-ElektroCalc/) · [отчёт](../02-ElektroCalc/report-lesson-2.md) |
-| 2 | **ElektroPro AI** — помощник электрика | Пошаговый квиз-калькулятор и расчёт стоимости работ | [`03-ElektroPro-AI`](../03-ElektroPro-AI/) · [отчёт](../03-ElektroPro-AI/report-lesson-3.md) |
-| 3 | **SmartSmeta** — каталог сметных работ | Категории, поиск, быстрый демо-заказ | [`04-SmartSmeta`](../04-SmartSmeta/) · [отчёт](../04-SmartSmeta/report-lesson-4.md) |
-| 4 | **MasterBook** — онлайн-запись мастера | Слоты по услугам и мастерам, проверка пересечений | [`05-MasterBook`](../05-MasterBook/) · [отчёт](../05-MasterBook/report-lesson-5.md) |
-| 5 | **KaspiPrice** — сравнение предложений | Оценка полной стоимости; медиа-раздел с главами и комментариями | [`06-KaspiPrice`](../06-KaspiPrice/) · [отчёт](../06-KaspiPrice/report-lesson-6.md) |
-| 6 | **Glow Desk** — панель «Автозаписи» | KPI, SVG-аналитика, статусы, CSV-экспорт | [`07-AutoZapись`](./) · [отчёт](./report-lesson-7.md) |
+| 1 | **ElektroCalc** — расчёты для электриков | Мобильная веб-визитка, форма заявки с валидацией | [Репозиторий](https://github.com/popovivan19902015-alt/elektrocalc) · [отчёт](https://github.com/popovivan19902015-alt/elektrocalc/blob/main/report-lesson-2.md) |
+| 2 | **ElektroPro AI** — помощник электрика | Пошаговый квиз-калькулятор и расчёт стоимости работ | [Репозиторий](https://github.com/popovivan19902015-alt/elektropro-ai) · [отчёт](https://github.com/popovivan19902015-alt/elektropro-ai/blob/main/report-lesson-3.md) |
+| 3 | **SmartSmeta** — каталог сметных работ | Категории, поиск, быстрый демо-заказ | [Репозиторий](https://github.com/popovivan19902015-alt/smart-smeta) · [отчёт](https://github.com/popovivan19902015-alt/smart-smeta/blob/main/report-lesson-4.md) |
+| 4 | **MasterBook** — онлайн-запись мастера | Слоты по услугам и мастерам, проверка пересечений | [Репозиторий](https://github.com/popovivan19902015-alt/masterbook) · [отчёт](https://github.com/popovivan19902015-alt/masterbook/blob/main/report-lesson-5.md) |
+| 5 | **KaspiPrice** — сравнение предложений | Оценка полной стоимости; медиа-раздел с главами и комментариями | [Репозиторий](https://github.com/popovivan19902015-alt/kaspi-price) · [отчёт](https://github.com/popovivan19902015-alt/kaspi-price/blob/main/report-lesson-6.md) |
+| 6 | **Glow Desk** — панель «Автозаписи» | KPI, SVG-аналитика, статусы, CSV-экспорт | [Репозиторий](https://github.com/popovivan19902015-alt/glow-desk) · [отчёт](https://github.com/popovivan19902015-alt/glow-desk/blob/main/report-lesson-7.md) |
 
 ### Краткие описания
 
-1. **ElektroCalc** — лендинг/визитка для электрика: контакты, заявка, базовая валидация телефона.
-2. **ElektroPro AI** — интерактивный расчёт объёма и стоимости работ через квиз.
-3. **SmartSmeta** — каталог типовых работ со сметой и быстрым заказом.
-4. **MasterBook** — запись к мастеру с выбором услуги, мастера и свободного слота.
-5. **KaspiPrice** — сравнение предложений по полной стоимости + учебный видеоразбор.
-6. **Glow Desk** — панель салона: метрики выручки, график, статусы записей и выгрузка CSV.
+1. **ElektroCalc** — лендинг/визитка для электрика: контакты, заявка, базовая валидация телефона. Код и отчёт доступны в [публичном репозитории](https://github.com/popovivan19902015-alt/elektrocalc).
+2. **ElektroPro AI** — интерактивный расчёт объёма и стоимости работ через квиз. Код и отчёт доступны в [публичном репозитории](https://github.com/popovivan19902015-alt/elektropro-ai).
+3. **SmartSmeta** — каталог типовых работ со сметой и быстрым заказом. Код и отчёт доступны в [публичном репозитории](https://github.com/popovivan19902015-alt/smart-smeta).
+4. **MasterBook** — запись к мастеру с выбором услуги, мастера и свободного слота. Код и отчёт доступны в [публичном репозитории](https://github.com/popovivan19902015-alt/masterbook).
+5. **KaspiPrice** — сравнение предложений по полной стоимости + учебный видеоразбор. Код и отчёт доступны в [публичном репозитории](https://github.com/popovivan19902015-alt/kaspi-price).
+6. **Glow Desk** — панель салона: метрики выручки, график, статусы записей и выгрузка CSV. Код и отчёт доступны в [публичном репозитории](https://github.com/popovivan19902015-alt/glow-desk).
 
 ---
 
